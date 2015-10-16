@@ -1,4 +1,3 @@
-### Server-side usage
 The following steps outline how you can use *spray-hawk* on a server app using *spray-routing*
 
 #### 1. Import *spray-hawk* to your project
